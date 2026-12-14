@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smoker Survey</title>
+</head>
+<body>
+  <form>
+    <div>
+      <label for="name">Siapa Nama Anda?</label>
+      <div><input type="text" id="name" name="name"></div>
+    </div>
+    <div>
+      <label for="age">Berapa Umur Anda?</label>
+      <div><input type="number" id="age" name="age"></div>
+    </div>
+    <div>
+      <label for="gender">Apa Jenis Kelamin Anda?</label>
+      <div>
+        <input type="radio" id="gender" name="gender" value="L">Laki-laki
+        <input type="radio" id="gender" name="gender" value="P">Perempuan
+      </div>
+    </div>
+    <div>
+      <label for="smoker">Apakah Anda Merokok?</label>
+      <div>
+        <input type="radio" value="ya" name="smoker">Ya
+        <input type="radio" value="tidak" name="smoker">Tidak
+      </div>
+    </div>
+    <div>
+      <label for="smoke-type">Jika anda perokok, rokok apa yang anda pernah coba?</label>
+      <div>
+        <div><input type="checkbox" id="smoke-type" name="smoke-type" value="garpit">Gudang Garam Filter</div>
+        <div><input type="checkbox" id="smoke-type" name="smoke-type" value="luck-strike">Luck Strike</div>
+        <div><input type="checkbox" id="smoke-type" name="smoke-type" value="marbol">Marlboro</div>
+        <div><input type="checkbox" id="smoke-type" name="smoke-type" value="esse">Esse</div>
+      </div>
+    </div>
+  </form>
+</body>
+</html>
