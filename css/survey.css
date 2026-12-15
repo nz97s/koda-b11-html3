@@ -1,0 +1,35 @@
+body {
+  background-color: rgb(230, 196, 238);
+}
+
+h1 {
+
+  color: rgb(71, 2, 71);
+}
+
+table {
+  border: 2px solid rgb(64, 2, 64)
+}
+
+th {
+  border: 2px solid rgb(64, 2, 64);
+  background-color: purple;
+  color: white
+}
+
+tr.header {
+  padding: 5px;
+  width: 50px;
+  height: 40px;
+}
+
+tr.sec-header {
+  padding: 5px;
+  width: 40px;
+  height: 40px;
+}
+
+tr.body > td {
+  text-align: center;
+  border: 2px solid;
+}

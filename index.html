@@ -3,33 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
   <title>Smoker Survey</title>
 </head>
 <body>
-  <form action="">
-    <div>
+  <div>
+    <h1>Survey Perokok</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam unde sapiente dolorem incidunt inventore eligendi sequi repudiandae necessitatibus velit minima, facere fugiat officiis in quod cum tempore voluptatum. Non, praesentium!</p>
+  </div>
+  <form>
+    <div class="name">
       <label for="name">Siapa Nama Anda?</label>
       <div><input type="text" id="name" name="name"></div>
     </div>
-    <div>
+    <div class="age">
       <label for="age">Berapa Umur Anda?</label>
       <div><input type="number" id="age" name="age"></div>
     </div>
-    <div>
+    <div class="gender">
       <p>Apakah Jenis Kelamin Anda?</p>
       <div>
         <label for="gender-l"><input type="radio" id="gender-l" name="gender" value="L">Laki-laki</label>
         <label for="gender-p"><input type="radio" id="gender-p" name="gender" value="P">Perempuan</label>
       </div>
     </div>
-    <div>
-      <p>Apakah Anda Merokok?<</p>
+    <div class="smoke-type">
+      <p>Apakah Anda Merokok?</p>
       <div>
         <label for="smoker-ya"><input type="radio" id="smoker-ya" value="ya" name="smoker">Ya</label>
         <label for="smoker-tidak"><input type="radio" id="smoker-tidak" value="tidak" name="smoker">Tidak</label>
       </div>
     </div>
-    <div>
+    <div class="smoker">
       <p>Jika anda perokok, rokok apa yang anda pernah coba?</p>
       <div>
         <div><label for="smoke-type-garpit"><input type="checkbox" id="smoke-type-garpit" name="smoke-type" value="garpit">Gudang Garam Filter</label></div>
@@ -38,11 +43,11 @@
         <div><label for="smoke-type-esse"><input type="checkbox" id="smoke-type-esse" name="smoke-type" value="esse">Esse</label></div>
       </div>
     </div>
-    <div>
-      <button type="submit">Submit</button></a>
-      <button type="reset">Reset</button>
+    <div class="button">
+      <button class="submit-button" type="submit">Submit</button></a>
+      <button class="reset-button"" type="reset">Reset</button>
     </div>
   </form>
-  <div><button><a href="survey.html">Hasil Survey</a></button></div>
+  <button><a href="survey.html">Hasil Survey</a></button>
 </body>
 </html>

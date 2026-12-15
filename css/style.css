@@ -1,0 +1,89 @@
+body {
+  background-color: rgb(230, 196, 238);
+  justify-items: center;
+
+}
+
+form {
+  align-items: center;
+}
+
+body > div {
+  justify-content: center;
+  align-content: center;
+  width: 500px;
+  height: 200px;
+  background-color: white;
+  border: 2px transparent;
+  border-radius: 5px;
+  border-top: 5px solid purple;
+  padding: 5px;
+}
+
+p {
+  text-align: left;
+}
+
+div.name {
+  width: 500px;
+  height: 70px;
+}
+div.age {
+  width: 500px;
+  height: 70px;
+}
+
+div.gender {
+  width: 500px;
+  height: 100px;
+}
+
+div.smoke-type{
+  width: 500px;
+  height: 100px;
+}
+
+form > div {
+  align-items: center;
+  align-content: center;
+  width: 500px;
+  height: 130px;
+  margin-top: 40px;
+  padding: 10px;
+  border: none;
+  background-color: white;
+  border-radius: 5px;
+}
+
+form > div > div > input {
+  border: none;
+  border-bottom: 1px solid;
+}
+form > div:last-child {
+  background: none;
+  margin: 0px;
+  padding: 0px;
+}
+
+button.submit-button {
+  width: 100px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background-color: purple;
+  color: white;
+}
+
+button.reset-button {
+  width: 100px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background-color: purple;
+  color: white;
+}
+
+input {
+  padding-top: 10px;
+}
+
