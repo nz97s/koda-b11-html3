@@ -10,4 +10,5 @@ survey.addEventListener('submit', function(event) {
   storage.push({...data,smoketype : dataSmokeType})
 
   window.localStorage.setItem("surveyResult",JSON.stringify(storage))
+  window.location.reload()
 })
